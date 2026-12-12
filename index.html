@@ -16,7 +16,8 @@ button{background:#0f766e;color:#fff;border:0;padding:6px 12px;border-radius:6px
 </style><style id="ps"></style></head><body>
 <div id="lg" class="card"><h2>E-Rapor Kurikulum Merdeka</h2><p><input id="u" placeholder="Username (siswa: NIS)" style="width:100%;box-sizing:border-box"></p><p><input id="p" type="password" placeholder="Password" style="width:100%;box-sizing:border-box"></p><button onclick="doLogin()">Masuk</button></div>
 <div id="app" style="display:none"><div id="nav"></div><div id="main"></div></div><div id="prn"></div>
-<script>
+
+  <script>
 let T,ME,SCH,R={},$=s=>document.querySelector(s);
 const run=(f,...a)=>new Promise((ok,no)=>google.script.run.withSuccessHandler(ok).withFailureHandler(e=>{alert(e.message);no(e)})[f](...a));
 const api=(f,...a)=>run('api',T,f,a);
